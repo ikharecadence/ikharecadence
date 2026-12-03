@@ -6,4 +6,4 @@
 - 🤖 **Core Tech Stack:** Siemens Tecnomatix Process Simulate, FANUC Roboguide, PLC Automation, Additive Manufacturing, Python, and Lean Six Sigma.
 - 🎯 **Open to roles in:** Robotics Simulation, PLM Implementation, and Industrial Automation Engineering.
 - 💬 **Ask me about:** Offline robot programming (OLP), collision-avoidance validation, digital twins, or Lean workflows.
-- 📫 **Connect with me:** [LinkedIn](www.linkedin.com/in/ishankhare0) | [Medium](https://medium.com/ishankhare2005)
+- 📫 **Connect with me:** [LinkedIn](www.linkedin.com/in/ishankhare0) | [Medium](https://medium.com/@ishankhare2005)
