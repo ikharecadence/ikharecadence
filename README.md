@@ -1,6 +1,6 @@
 ## Hi! I'm Ishan A Khare
 
-**Robotics & Automation Engineer** based in Pune, India — bridging European simulation tech with Japanese Lean manufacturing principles.
+**Robotics & Automation Engineer** based in Pune, India. Bridging European simulation tech with Japanese Lean manufacturing principles & Indian Patent laws.
 
 **Currently working on:** Molecular Dynamics capstone research on nanoporous aluminium (supported by RWTH Aachen University).
 
